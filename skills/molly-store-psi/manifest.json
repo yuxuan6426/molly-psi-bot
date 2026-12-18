@@ -1,0 +1,15 @@
+{
+  "id": "molly-store-psi",
+  "name": "茉莉奶白门店月结助手月结",
+  "version": "1.0.0",
+  "description": "按本店流程整理当月资料，生成月结结果并说明异常。",
+  "defaultEnabled": true,
+  "triggerTerms": [
+    "茉莉奶白",
+    "本月做账",
+    "发财务",
+    "订货汇总",
+    "进销存月结"
+  ],
+  "requiredCapabilities": []
+}

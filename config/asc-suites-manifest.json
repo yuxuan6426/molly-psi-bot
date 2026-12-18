@@ -1,0 +1,333 @@
+{
+  "schemaVersion": "asc-bot-forge.embedded-suites.v1",
+  "brandSlug": "molly-psi-bot",
+  "suiteCount": 2,
+  "suites": [
+    {
+      "name": "molly-store-psi",
+      "mode": "vendor",
+      "relativeRoot": "embedded-skills/molly-store-psi",
+      "entrypoint": "run-folder.mjs",
+      "summary": "读取本月资料文件夹，生成茉莉奶白月结报表、订货汇总与核对结果。",
+      "hasAscCli": true,
+      "hasSkillMd": true,
+      "hasDomainSkill": true,
+      "fileCount": 30,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 35,
+          "sha256": "1cf035d0bef2609ea79ca97ec0636e4d120005b30dd1d3b96d837520f54b4002"
+        },
+        {
+          "path": ".gitignore",
+          "bytes": 34,
+          "sha256": "fbb61a4e7223c6eae8a7d32bc12f27699685b3bec938fe16d80a826594764228"
+        },
+        {
+          "path": "asc.mjs",
+          "bytes": 5127,
+          "sha256": "92f5bce55bb167ce1b68560cf133619ae2861401b9bac4481716e01cc1a00dd3"
+        },
+        {
+          "path": "domain/adapter.mjs",
+          "bytes": 1273,
+          "sha256": "53eb13db1358a60b2f1c05188b9be093f1700b8d9a8149c293985a7daf65e063"
+        },
+        {
+          "path": "domain/category_rules.json",
+          "bytes": 2728,
+          "sha256": "779876394bc7f7000c9771ec428776a8481c2bb573c6b4b7f7a9ff5ac0050938"
+        },
+        {
+          "path": "domain/environment.json",
+          "bytes": 262,
+          "sha256": "0088578360c61a9252b93a7f9dbc2cfa477c6a120eeeac39756f3d594f25fda7"
+        },
+        {
+          "path": "domain/guide.md",
+          "bytes": 2432,
+          "sha256": "3ba7d5cb09175900a6e1d867d27ce7ae459d8509f39529f3ed89519d8adf7309"
+        },
+        {
+          "path": "domain/molly_engine.py",
+          "bytes": 13591,
+          "sha256": "e491848de4aaa0112535fb1743fd151436782755cc78663d8d54c3028ada7519"
+        },
+        {
+          "path": "domain/okf/formula-invariants.md",
+          "bytes": 1818,
+          "sha256": "57e0f1ce11f842915f5d6c4ed0b11d87715661e1df192101a3396dfa3c2b1d9a"
+        },
+        {
+          "path": "domain/okf/index.md",
+          "bytes": 498,
+          "sha256": "63ac8b531afbf5eb4e845e8d3fd2e6527174775de26e4001a7cf577807621cf1"
+        },
+        {
+          "path": "domain/okf/molly-rules.md",
+          "bytes": 844,
+          "sha256": "7cb3a7af2b3ba007b92ae44a534ccfb63c63f4d544a7d66cb9834cb02684dac5"
+        },
+        {
+          "path": "domain/psi_catering.py",
+          "bytes": 95527,
+          "sha256": "5f9ac7f8e3d26ee6d21c3f3eb36a8e5a6f2a13bd3f1959c8e225cf768c480f90"
+        },
+        {
+          "path": "domain/psi_common.py",
+          "bytes": 13777,
+          "sha256": "3f65875f5b2b5d83b628f255e07a5a19a4348d957d58e3ae60164807c039b7df"
+        },
+        {
+          "path": "domain/python.mjs",
+          "bytes": 3242,
+          "sha256": "bf94339658ce48997ae866d849d5f8382671a01771dc2af52332594f757ab8d8"
+        },
+        {
+          "path": "domain/skill.json",
+          "bytes": 601,
+          "sha256": "d4dabea69298a256bcfb74dcfa759b55342d70b0af9e66ac0186605914fe36b7"
+        },
+        {
+          "path": "evolve.mjs",
+          "bytes": 3652,
+          "sha256": "0be289efb8b775e969d0995968b64429cccbf2975e02317b62e01f87c207d7e4"
+        },
+        {
+          "path": "GUIDE.md",
+          "bytes": 1711,
+          "sha256": "a9c20093e2ac1029040de90e095469c83f174286bbd2657a94b49eaaccc180e3"
+        },
+        {
+          "path": "lib/discovery.mjs",
+          "bytes": 2799,
+          "sha256": "259124faa170955b95adc7cb9b4a138947b08ae44d608d7c6c358c4484b8dfab"
+        },
+        {
+          "path": "lib/env.mjs",
+          "bytes": 4430,
+          "sha256": "1ed07a4135fb03f049e77320e4266d69f7d0821f826e3da5660c112bf433f424"
+        },
+        {
+          "path": "lib/hosts.mjs",
+          "bytes": 2498,
+          "sha256": "9d51420ce61b2013e3dad36bc0beb0111d90265872d80cadbb5cb6b1c98e9ca4"
+        },
+        {
+          "path": "lib/io.mjs",
+          "bytes": 3985,
+          "sha256": "75b12eed49b52c6dd116ec51980a6cf72469f0fb234b2c8902161a4b529fffd8"
+        },
+        {
+          "path": "lib/knowledge.mjs",
+          "bytes": 3125,
+          "sha256": "6cd77ecaa4b6ec018b5aac5eb775dcfa29224f90ed4230ae7f0b590ebeb9ec28"
+        },
+        {
+          "path": "lib/pack.mjs",
+          "bytes": 5467,
+          "sha256": "c026927854eefb1e43a645dae12a4f546dd0346f6d970ca4adc5ff0a99edcc6a"
+        },
+        {
+          "path": "lib/rules.mjs",
+          "bytes": 5814,
+          "sha256": "a00dc6331d8c50c834a26d15f83f5437cee52255e2b6376f08f5b6cf8167270e"
+        },
+        {
+          "path": "lib/task.mjs",
+          "bytes": 4521,
+          "sha256": "76c718a7b142fc41078b2974b8eb5d136063335d79696e3633ebe80ef3758423"
+        },
+        {
+          "path": "package.json",
+          "bytes": 287,
+          "sha256": "ae086da4605af46b692550ace4034a8402a44492b58b96b72687566407903b8c"
+        },
+        {
+          "path": "repair/SKILL.md",
+          "bytes": 694,
+          "sha256": "eb8151246290ec570935e79377ec6e6bc4fd88e38391581fef21f189b7ba5e34"
+        },
+        {
+          "path": "rules.json",
+          "bytes": 34,
+          "sha256": "0d7dfa78d6df7ea80c354e353b7255483e2b92d49d058b6984fd31302a6ea4fe"
+        },
+        {
+          "path": "run-folder.mjs",
+          "bytes": 6799,
+          "sha256": "d31c45279fbddfef9106a492a58812c52a2966bd320937efe2921866d7c103f1"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 452,
+          "sha256": "96d9f504b6e0795d5d5039ce259374e75ad8360683d3ef40b3419eabd9cd27b2"
+        }
+      ]
+    },
+    {
+      "name": "molly-store-psi-learning",
+      "mode": "vendor",
+      "relativeRoot": "embedded-skills/molly-store-psi-learning",
+      "entrypoint": "evolve.mjs",
+      "summary": "保存店员确认过的门店经验",
+      "hasAscCli": true,
+      "hasSkillMd": true,
+      "hasDomainSkill": true,
+      "fileCount": 30,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 35,
+          "sha256": "1cf035d0bef2609ea79ca97ec0636e4d120005b30dd1d3b96d837520f54b4002"
+        },
+        {
+          "path": ".gitignore",
+          "bytes": 34,
+          "sha256": "fbb61a4e7223c6eae8a7d32bc12f27699685b3bec938fe16d80a826594764228"
+        },
+        {
+          "path": "asc.mjs",
+          "bytes": 5127,
+          "sha256": "92f5bce55bb167ce1b68560cf133619ae2861401b9bac4481716e01cc1a00dd3"
+        },
+        {
+          "path": "domain/adapter.mjs",
+          "bytes": 1273,
+          "sha256": "53eb13db1358a60b2f1c05188b9be093f1700b8d9a8149c293985a7daf65e063"
+        },
+        {
+          "path": "domain/category_rules.json",
+          "bytes": 2728,
+          "sha256": "779876394bc7f7000c9771ec428776a8481c2bb573c6b4b7f7a9ff5ac0050938"
+        },
+        {
+          "path": "domain/environment.json",
+          "bytes": 262,
+          "sha256": "0088578360c61a9252b93a7f9dbc2cfa477c6a120eeeac39756f3d594f25fda7"
+        },
+        {
+          "path": "domain/guide.md",
+          "bytes": 2432,
+          "sha256": "3ba7d5cb09175900a6e1d867d27ce7ae459d8509f39529f3ed89519d8adf7309"
+        },
+        {
+          "path": "domain/molly_engine.py",
+          "bytes": 13591,
+          "sha256": "e491848de4aaa0112535fb1743fd151436782755cc78663d8d54c3028ada7519"
+        },
+        {
+          "path": "domain/okf/formula-invariants.md",
+          "bytes": 1818,
+          "sha256": "57e0f1ce11f842915f5d6c4ed0b11d87715661e1df192101a3396dfa3c2b1d9a"
+        },
+        {
+          "path": "domain/okf/index.md",
+          "bytes": 498,
+          "sha256": "63ac8b531afbf5eb4e845e8d3fd2e6527174775de26e4001a7cf577807621cf1"
+        },
+        {
+          "path": "domain/okf/molly-rules.md",
+          "bytes": 844,
+          "sha256": "7cb3a7af2b3ba007b92ae44a534ccfb63c63f4d544a7d66cb9834cb02684dac5"
+        },
+        {
+          "path": "domain/psi_catering.py",
+          "bytes": 95527,
+          "sha256": "5f9ac7f8e3d26ee6d21c3f3eb36a8e5a6f2a13bd3f1959c8e225cf768c480f90"
+        },
+        {
+          "path": "domain/psi_common.py",
+          "bytes": 13777,
+          "sha256": "3f65875f5b2b5d83b628f255e07a5a19a4348d957d58e3ae60164807c039b7df"
+        },
+        {
+          "path": "domain/python.mjs",
+          "bytes": 3242,
+          "sha256": "bf94339658ce48997ae866d849d5f8382671a01771dc2af52332594f757ab8d8"
+        },
+        {
+          "path": "domain/skill.json",
+          "bytes": 601,
+          "sha256": "d4dabea69298a256bcfb74dcfa759b55342d70b0af9e66ac0186605914fe36b7"
+        },
+        {
+          "path": "evolve.mjs",
+          "bytes": 3652,
+          "sha256": "0be289efb8b775e969d0995968b64429cccbf2975e02317b62e01f87c207d7e4"
+        },
+        {
+          "path": "GUIDE.md",
+          "bytes": 1711,
+          "sha256": "a9c20093e2ac1029040de90e095469c83f174286bbd2657a94b49eaaccc180e3"
+        },
+        {
+          "path": "lib/discovery.mjs",
+          "bytes": 2799,
+          "sha256": "259124faa170955b95adc7cb9b4a138947b08ae44d608d7c6c358c4484b8dfab"
+        },
+        {
+          "path": "lib/env.mjs",
+          "bytes": 4430,
+          "sha256": "1ed07a4135fb03f049e77320e4266d69f7d0821f826e3da5660c112bf433f424"
+        },
+        {
+          "path": "lib/hosts.mjs",
+          "bytes": 2498,
+          "sha256": "9d51420ce61b2013e3dad36bc0beb0111d90265872d80cadbb5cb6b1c98e9ca4"
+        },
+        {
+          "path": "lib/io.mjs",
+          "bytes": 3985,
+          "sha256": "75b12eed49b52c6dd116ec51980a6cf72469f0fb234b2c8902161a4b529fffd8"
+        },
+        {
+          "path": "lib/knowledge.mjs",
+          "bytes": 3125,
+          "sha256": "6cd77ecaa4b6ec018b5aac5eb775dcfa29224f90ed4230ae7f0b590ebeb9ec28"
+        },
+        {
+          "path": "lib/pack.mjs",
+          "bytes": 5467,
+          "sha256": "c026927854eefb1e43a645dae12a4f546dd0346f6d970ca4adc5ff0a99edcc6a"
+        },
+        {
+          "path": "lib/rules.mjs",
+          "bytes": 5814,
+          "sha256": "a00dc6331d8c50c834a26d15f83f5437cee52255e2b6376f08f5b6cf8167270e"
+        },
+        {
+          "path": "lib/task.mjs",
+          "bytes": 4521,
+          "sha256": "76c718a7b142fc41078b2974b8eb5d136063335d79696e3633ebe80ef3758423"
+        },
+        {
+          "path": "package.json",
+          "bytes": 287,
+          "sha256": "ae086da4605af46b692550ace4034a8402a44492b58b96b72687566407903b8c"
+        },
+        {
+          "path": "repair/SKILL.md",
+          "bytes": 694,
+          "sha256": "eb8151246290ec570935e79377ec6e6bc4fd88e38391581fef21f189b7ba5e34"
+        },
+        {
+          "path": "rules.json",
+          "bytes": 34,
+          "sha256": "0d7dfa78d6df7ea80c354e353b7255483e2b92d49d058b6984fd31302a6ea4fe"
+        },
+        {
+          "path": "run-folder.mjs",
+          "bytes": 6799,
+          "sha256": "d31c45279fbddfef9106a492a58812c52a2966bd320937efe2921866d7c103f1"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 452,
+          "sha256": "96d9f504b6e0795d5d5039ce259374e75ad8360683d3ef40b3419eabd9cd27b2"
+        }
+      ]
+    }
+  ]
+}
