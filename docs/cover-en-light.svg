@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="294" viewBox="0 0 960 294" role="img" aria-label="Molly Tea · Two totals for one day.">
+<title>Molly Tea · Two totals for one day.</title>
+<defs>
+ <pattern id="swiss-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#F0F4F7" stroke-width="1.4"/></pattern>
+ <marker id="arrow" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#14624F"/></marker>
+ <style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif}.tech{font-family:'Cascadia Code',Consolas,monospace;letter-spacing:1px}</style>
+</defs>
+<rect width="960" height="294" fill="#FFFFFF"/><rect x="1" y="1" width="958" height="292" fill="url(#swiss-grid)" stroke="#0F172A" stroke-width="1.6"/>
+<rect x="33" y="28" width="9" height="16" stroke="none" stroke-width="1.5" fill="#C2410C"/>
+<text x="54" y="42" font-size="17" font-weight="650" fill="#425468" class="tech" text-anchor="start">FIG. 01   /   TEA   +   PSI</text>
+<text x="927" y="42" font-size="18" font-weight="660" fill="#14624F" class="tech" text-anchor="end">LOCAL   /   2.0.0-BETA.2</text>
+<path d="M32 61H928" stroke="#B5C4D0" stroke-width="1.5" fill="none"/>
+<text x="34" y="104" font-size="22" font-weight="670" fill="#14624F" class="copy" text-anchor="start">Molly Tea   /   Tea shop close</text>
+<text x="32" y="168" font-size="43" font-weight="750" fill="#0F172A" class="copy" text-anchor="start">Two totals for one day.</text>
+<text x="34" y="217" font-size="22" font-weight="525" fill="#425468" class="copy" text-anchor="start">Choose the right report. Reopen to verify.</text>
+<path d="M34 258H610" stroke="#B5C4D0" stroke-width="1.5" fill="none"/>
+<path d="M34 258v-12" stroke="#14624F" stroke-width="1.4" fill="none"/>
+<path d="M58 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M82 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M106 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M130 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M154 258v-12" stroke="#14624F" stroke-width="1.4" fill="none"/>
+<path d="M178 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M202 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M226 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M250 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M274 258v-12" stroke="#14624F" stroke-width="1.4" fill="none"/>
+<path d="M298 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M322 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M346 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M370 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M394 258v-12" stroke="#14624F" stroke-width="1.4" fill="none"/>
+<path d="M418 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M442 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M466 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M490 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M514 258v-12" stroke="#14624F" stroke-width="1.4" fill="none"/>
+<path d="M538 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M562 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<path d="M586 258v-6" stroke="#B5C4D0" stroke-width="1.4" fill="none"/>
+<rect x="650" y="83" width="276" height="178" stroke="#14624F" stroke-width="1.7" fill="#E5F4ED"/>
+<path d="M667 83h-17v17 M909 83h17v17 M650 244v17h17 M909 261h17v-17" stroke="#14624F" stroke-width="3.3" fill="none"/>
+<svg x="657" y="94" width="262" height="156" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 132" fill="none">
+<defs>
+<linearGradient id="leaf" x2=".8" y2="1"><stop stop-color="#579579"/><stop offset="1" stop-color="#174f41"/></linearGradient>
+<linearGradient id="milk" x1="0" y1=".2" x2=".4" y2="1"><stop stop-color="white"/><stop offset=".55" stop-color="#fffdf3"/><stop offset="1" stop-color="#e3e6cf"/></linearGradient>
+<g id="flower">
+<g id="p"><path d="M0 3C-5-6-20-22-13-33-7-44 8-41 11-31 16-18 3-7 0 3Z" fill="url(#milk)" stroke="#a7b8a3" stroke-width=".9"/><path d="M-1-5Q-7-19-3-32" stroke="#dfdfc7"/></g>
+<use href="#p" transform="rotate(52)"/><use href="#p" transform="rotate(103)"/><use href="#p" transform="rotate(155)"/><use href="#p" transform="rotate(206)"/><use href="#p" transform="rotate(258)"/><use href="#p" transform="rotate(310)"/>
+<g fill="#d8a343"><circle r="5"/><circle cx="-6" cy="-4" r="2.1"/><circle cx="1" cy="-8" r="2"/><circle cx="7" cy="-3" r="2.2"/><circle cx="6" cy="5" r="2"/><circle cx="-6" cy="5" r="2"/><circle cy="8" r="1.7"/></g><circle r="2.5" fill="#fce9a5"/></g>
+</defs>
+<path d="M25 106Q91 117 162 31M44 102Q48 80 33 64M95 88L148 86" stroke="#467561" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M79 94C49 98 24 86 13 46 48 55 75 56 79 94ZM104 80C121 41 159 47 201 43 178 74 156 92 104 80Z" fill="url(#leaf)"/>
+<path d="M57 102C93 76 130 103 150 114 98 120 86 130 57 102Z" fill="#1d5d48"/>
+<path d="M119 65Q112 28 155 10Q155 50 119 65M51 68Q31 45 51 22Q68 45 51 68" fill="#8caa79"/>
+<g stroke="#dae6bc" stroke-width="1.3" stroke-linecap="round"><path d="M66 88 25 57M63 103Q89 102 132 112M128 74Q156 62 184 50M49 55 50 32M126 49 149 19"/></g>
+<use href="#flower" transform="translate(146 79) rotate(20) scale(.63)"/>
+<use href="#flower" transform="translate(88 56) rotate(-14) scale(1.2)"/>
+<path fill="#cf993c" d="m174 19 2 6 6 2-6 2-2 6-2-6-6-2 6-2ZM28 25l1 4 4 1-4 2-1 4-2-4-4-2 4-1Z"/></svg>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "suite": "molly-store-psi",
+  "files": {
+    "app/assistant.py": "ae02a64ab11963e981ab6a3bd4b64301ed8362c6b00cb44df339adc4e8ee265d",
+    "app/ledger.py": "bddf8b323a4d83b6b64b834c876919384e545adf4860c86a2d1d16b3ae14d505",
+    "app/service.py": "ce43c2edeb0835a0c2aad3cb2350bbfa31f3b1f7e122d0e4166f5c0484d74365",
+    "native/month.py": "c4314d84e55abcf3e30cdc15308eeafddb11b3257ce92329500edb62e90ce39d",
+    "product.json": "1e916559bc04f6f11d25278ce8b24df03d75126624a2c2fb0e92ffa40404df0b",
+    "suite/category_rules.json": "f03ed81f14c3be03ae397e21d3470a36373bc9bf6aa37a08867da1e8e64c2576",
+    "suite/molly_engine.py": "c7d2e322b7461998d65369cdfacd37dcf92ac34a06e8ddebd54893a3385c9480",
+    "suite/psi_catering.py": "e6e71360de4a592b34f1d85d26881142fab7a6eb382b9ce3e2cd71216c1cc911",
+    "suite/psi_common.py": "6de30c1ce0fc75bc8807ea69bbe2e9dd42f8ac3137216989fbd445f8da9322bc"
+  }
+}

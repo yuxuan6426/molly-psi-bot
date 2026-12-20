@@ -1,0 +1,21 @@
+{
+  "name": "茉莉奶白门店月结助手",
+  "short_name": "茉莉奶白",
+  "description": "门店进销存和月结",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#155eef",
+  "icons": [
+    {
+      "src": "/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

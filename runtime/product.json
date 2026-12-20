@@ -1,0 +1,15 @@
+{
+  "slug": "molly-psi-bot",
+  "appId": "com.ascbot.mollypsibot",
+  "suite": "molly-store-psi",
+  "revision": "3f09e07",
+  "engine": "molly_engine.py",
+  "inputs": [
+    "molly_engine.py",
+    "category_rules.json",
+    "psi_catering.py",
+    "psi_common.py"
+  ],
+  "name": "茉莉奶白门店月结助手",
+  "id": "molly"
+}

@@ -1,0 +1,9 @@
+{
+  "upstreamRepo": "https://github.com/milind-soni/OpenMausBot",
+  "upstreamVersion": "0.1.209",
+  "upstreamLicense": "Apache-2.0",
+  "strippedDirectories": [
+    "enterprise/"
+  ],
+  "notes": "Non-redistributable enterprise/ directory removed per upstream enterprise/LICENSE clause 4; remaining tree is pure Apache License 2.0 with all LICENSE, NOTICE, and third_party declarations preserved."
+}
