@@ -6,13 +6,13 @@
  <style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif}.tech{font-family:'Cascadia Code',Consolas,monospace;letter-spacing:1px}</style>
 </defs>
 <rect width="960" height="294" fill="#0B1120"/><rect x="1" y="1" width="958" height="292" fill="url(#swiss-grid)" stroke="#F8FAFC" stroke-width="1.6"/>
-<rect x="33" y="28" width="9" height="16" stroke="none" stroke-width="1.5" fill="#F97316"/>
-<text x="54" y="42" font-size="17" font-weight="650" fill="#C4D1DE" class="tech" text-anchor="start">FIG. 01   /   TEA   +   PSI</text>
-<text x="927" y="42" font-size="18" font-weight="660" fill="#89E3C1" class="tech" text-anchor="end">LOCAL   /   2.0.0-BETA.2</text>
+<rect x="33" y="28" width="9" height="16" stroke="none" fill="#F97316"/>
+<text x="54" y="42" font-size="17" font-weight="650" fill="#C4D1DE" class="tech" text-anchor="start">FIG. 01   /   TEA   ·   WORKBENCH</text>
+<text x="927" y="42" font-size="17" font-weight="660" fill="#89E3C1" class="tech" text-anchor="end">LOCAL   /   2.0.0-BETA.2</text>
 <path d="M32 61H928" stroke="#3B5063" stroke-width="1.5" fill="none"/>
-<text x="34" y="104" font-size="22" font-weight="670" fill="#89E3C1" class="copy" text-anchor="start">茉莉奶白   /   茶饮月结</text>
-<text x="32" y="168" font-size="44" font-weight="750" fill="#F8FAFC" class="copy" text-anchor="start">两份日报，同一天。</text>
-<text x="34" y="217" font-size="24" font-weight="525" fill="#C4D1DE" class="copy" text-anchor="start">由你选定版本，助手记住结果。</text>
+<text x="34" y="104" font-size="21" font-weight="670" fill="#89E3C1" text-anchor="start">茉莉奶白   /   茶饮月结工作台</text>
+<text x="32" y="168" font-size="42" font-weight="750" fill="#F8FAFC" text-anchor="start">两份日报，同一天。</text>
+<text x="34" y="217" font-size="23" font-weight="525" fill="#C4D1DE" text-anchor="start">由你选定版本，助手记住结果。</text>
 <path d="M34 258H610" stroke="#3B5063" stroke-width="1.5" fill="none"/>
 <path d="M34 258v-12" stroke="#89E3C1" stroke-width="1.4" fill="none"/>
 <path d="M58 258v-6" stroke="#3B5063" stroke-width="1.4" fill="none"/>
