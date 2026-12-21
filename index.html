@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>茉莉奶白月结工作台 · molly-psi-bot</title>
+  <meta name="description" content="茶饮门店本机月结对话工作台：保留同日营收冲突原件，由负责人选定生效版本，支持无密钥合成案例验证与本机 Web 工作台。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-anchor" aria-hidden="true"></span>
+        <span>molly-psi-bot</span>
+        <span class="brand-badge" data-i18n="edition_badge">BOT 工作台</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#workflow" data-i18n="nav_flow">业务流程</a>
+        <a href="#prompts" data-i18n="nav_prompt">AI 接入</a>
+        <a href="#compare" data-i18n="nav_compare">价值对照</a>
+        <a href="#dual" data-i18n="nav_dual">双形态与三店</a>
+      </nav>
+      <div class="controls">
+        <button class="btn-chip" id="lang-toggle" type="button" aria-label="Toggle language">EN</button>
+        <button class="btn-chip" id="theme-toggle" type="button" aria-label="Toggle theme">DARK</button>
+        <a class="btn-chip" href="https://github.com/yuxuan6426/molly-psi-bot" target="_blank" rel="noopener" data-i18n="btn_repo">GitHub 仓库</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="frame frame-accent hero-card">
+          <div class="sheet-meta">
+            <span data-i18n="meta_left">茶饮门店月结 · 本地桌面与 Web 工作台 · APACHE-2.0</span>
+            <span class="sheet-pill" data-i18n="meta_pill">2.0.0-beta.2 · Windows x64</span>
+          </div>
+          <div class="cover-wrap">
+            <img id="cover-img" src="assets/cover-zh-light.svg" alt="茉莉奶白月结工作台">
+          </div>
+          <h1 data-i18n="hero_h1">茉莉奶白月结工作台</h1>
+          <p class="hero-lead" data-i18n="hero_lead">同一天收到两份营业日报，金额却不同。覆盖原件会丢掉依据，相加又会重复记账。工作台保留两份原件，等你选定一份生效，再带入月结草稿。</p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#prompts" data-i18n="cta_primary">复制 AI 助手一键复现指令</a>
+            <a class="btn-secondary" href="#workflow" data-i18n="cta_flow">查看核心流程</a>
+            <a class="btn-secondary" href="https://github.com/yuxuan6426/molly-psi-bot" target="_blank" rel="noopener" data-i18n="cta_repo">打开 GitHub 仓库</a>
+          </div>
+          <div class="io-strip">
+            <div class="io-cell">
+              <div class="io-tag" data-i18n="s1_tag">STEP 01</div>
+              <div class="io-title" data-i18n="s1_t">按月归档资料</div>
+              <p class="io-desc" data-i18n="s1_d">放入订货单、盘点表、日营收与上期财务表，相同附件自动按内容去重。</p>
+            </div>
+            <div class="io-cell">
+              <div class="io-tag" data-i18n="s2_tag">STEP 02</div>
+              <div class="io-title" data-i18n="s2_t">保留冲突原件</div>
+              <p class="io-desc" data-i18n="s2_d">同日多份营收不静默覆盖，由负责人对比原件后选择「采用新版」或「保留原版」。</p>
+            </div>
+            <div class="io-cell">
+              <div class="io-tag" data-i18n="s3_tag">STEP 03</div>
+              <div class="io-title" data-i18n="s3_t">核对草稿并定稿</div>
+              <p class="io-desc" data-i18n="s3_d">生成月结草稿与差异报告，核对账期与八位版本号后再确认定稿。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="workflow">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="flow_k">01 · 核心业务流程与工作台实景</div>
+          <h2 data-i18n="flow_h">两份同日日报如何保留原件并持久记录选择</h2>
+        </div>
+        <div class="frame frame-accent figure-wrap">
+          <img id="flow-img" src="assets/flow-zh-light.svg" alt="两份同日日报如何保留原件并持久记录选择">
+          <div class="figure-bar">
+            <span data-i18n="flow_caption">纯矢量瑞士蓝图流程图（自动跟随语言与深浅色主题切换）</span>
+            <a id="flow-link" class="btn-chip" href="assets/flow-zh-light.svg" target="_blank" rel="noopener" data-i18n="flow_open">新窗口查看原图 ↗</a>
+          </div>
+        </div>
+        <div class="frame figure-wrap desk-block">
+          <img src="assets/desk.png" alt="茉莉奶白月结工作台">
+          <div class="figure-bar">
+            <span data-i18n="desk_caption">桌面版空工作区实景（Web 预览沿用同一套对话、工作文件夹与本机浏览器入口）</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="prompts">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="prompt_k">02 · AI-NATIVE 接入舱</div>
+          <h2 data-i18n="prompt_h">用 AI 助手复现合成案例或启动本机工作台</h2>
+        </div>
+        <div class="frame frame-accent prompt-bay">
+          <div class="tab-row" role="tablist">
+            <button class="tab-btn active" type="button" data-prompt-tab="p1" data-i18n="t1">1. AI 一键复现验证</button>
+            <button class="tab-btn" type="button" data-prompt-tab="p2" data-i18n="t2">2. 启动本机 Web 工作台</button>
+            <button class="tab-btn" type="button" data-prompt-tab="p3" data-i18n="t3">3. 适配其他门店格式</button>
+          </div>
+          <p class="prompt-meta" id="prompt-meta">无需模型密钥，用合成单据验证同日营收冲突与持久化回查</p>
+          <div class="prompt-box" id="prompt-text">请在 Windows 上复现 https://github.com/yuxuan6426/molly-psi-bot 的 main 分支，放到固定永久目录 D:/StoreLab/molly-psi-bot（保留已有本地改动）。先读 README.md 与 AGENTS.md，在独立 Python 虚拟环境运行 tools/check.py，仅用合成案例，结合 tests/conflicts.py 解释同日两份营收为何只选一份以及重启后如何核实。</div>
+          <div class="prompt-footer">
+            <button class="btn-primary" id="copy-prompt" type="button" data-i18n="btn_copy">复制这段指令</button>
+            <span class="copy-status" id="copy-status" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="cmp_k">03 · 操作对照与关键边界</div>
+          <h2 data-i18n="cmp_h">普通聊天或手工整理 vs 本机门店工作台</h2>
+        </div>
+        <div class="grid-2" style="margin-bottom: 16px;">
+          <div class="frame card compare-before">
+            <h3 data-i18n="before_h">手工处理冲突与版本</h3>
+            <ul class="compare-list">
+            <li data-i18n="b0">同日重发营业日报时直接覆盖旧文件，事后审计找不到原始依据</li>
+            <li data-i18n="b1">多份重复附件混在同一目录，容易重复计入营收或盘点数量</li>
+            <li data-i18n="b2">已结月份发现漏单需更正时，难以追踪对后续月份期初的影响</li>
+            <li data-i18n="b3">依赖云端上传敏感账本，门店财务数据隐私难以把控</li>
+            </ul>
+          </div>
+          <div class="frame card compare-after">
+            <h3 data-i18n="after_h">使用本机月结工作台</h3>
+            <ul class="compare-list">
+            <li data-i18n="a0">两份同日冲突原件完整保留，由负责人显式选定并写入本机持久化账本</li>
+            <li data-i18n="a1">按文件内容自动去重附件，缺件时先展示可核实部分并清晰提示缺口</li>
+            <li data-i18n="a2">每次确认绑定账期与八位版本号，已结月份修订前先展示跨期影响</li>
+            <li data-i18n="a3">Web 状态与核算全程留在本机 .local/，不随公开仓库分发真实数据</li>
+            </ul>
+          </div>
+        </div>
+        <div class="frame card">
+          <h3 data-i18n="deliv_h" style="margin-bottom: 14px;">公开仓库包含哪些可立即验证的能力</h3>
+          <div class="deliverable-grid">
+          <div class="deliverable-item">
+            <div class="deliverable-name" data-i18n="d0_n">无密钥合成回归自检</div>
+            <p class="deliverable-desc" data-i18n="d0_d">一条命令运行 tools/check.py，校验文件指纹并复现 501/502 冲突持久化案例。</p>
+          </div>
+          <div class="deliverable-item">
+            <div class="deliverable-name" data-i18n="d1_n">本机 Web 对话工作台</div>
+            <p class="deliverable-desc" data-i18n="d1_d">启动 http://127.0.0.1:18832/，体验与桌面版一致的对话、工作文件夹与浏览器入口。</p>
+          </div>
+          <div class="deliverable-item">
+            <div class="deliverable-name" data-i18n="d2_n">完整脱敏核算引擎</div>
+            <p class="deliverable-desc" data-i18n="d2_d">开放对话桥接、月结核算引擎与示例分类规则，便于按自有门店格式扩展。</p>
+          </div>
+          <div class="deliverable-item">
+            <div class="deliverable-name" data-i18n="d3_n">清晰的数据与版本边界</div>
+            <p class="deliverable-desc" data-i18n="d3_d">本分支为 2.0.0-beta.2 源码与 Web 预览版，历史 v1.0.0 安装包早于当前架构。</p>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="dual">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker" data-i18n="dual_k">04 · 同店双形态与同系列门店</div>
+          <h2 data-i18n="dual_h">同店可切换命令行 Skill，三店独立维护</h2>
+        </div>
+        <div class="frame frame-accent dual-card">
+          <div>
+            <div class="dual-tag" data-i18n="sibling_tag">AI 助手与命令行套件</div>
+            <h3 data-i18n="sibling_t" style="margin:0 0 6px;">茉莉奶白月结 Skill</h3>
+            <p data-i18n="sibling_d" style="margin:0; font-size:14px; color:var(--ink-muted);">同一门店的命令行与 AI 助手套件，无界面直接处理目录并沉淀本机规则库。</p>
+          </div>
+          <div class="controls">
+            <a id="sibling-page-link" class="btn-primary" href="https://yuxuan6426.github.io/molly-store-psi/" target="_blank" rel="noopener" data-i18n="sibling_btn_page">打开产品页</a>
+            <a class="btn-secondary" href="https://github.com/yuxuan6426/molly-store-psi" target="_blank" rel="noopener" data-i18n="sibling_btn_repo">查看仓库</a>
+          </div>
+        </div>
+        <div class="grid-3">
+        <a class="frame family-card current" href="https://yuxuan6426.github.io/molly-psi-bot/" target="_blank" rel="noopener">
+          <div class="family-slug">molly-psi-bot</div>
+          <h3 data-i18n="f0_t" style="margin:0;">茉莉奶白月结工作台</h3>
+          <p data-i18n="f0_d" style="margin:0; font-size:13.5px; color:var(--ink-muted);">同一天收到两份营业日报，金额却不同。覆盖原件会丢掉依据，相加又会重复记账。工作台保留两份原件，等你选定一份生效，再带入月结草稿。</p>
+        </a>
+        <a class="frame family-card" href="https://yuxuan6426.github.io/fandeng-psi-bot/" target="_blank" rel="noopener">
+          <div class="family-slug">fandeng-psi-bot</div>
+          <h3 data-i18n="f1_t" style="margin:0;">樊登书店月结工作台</h3>
+          <p data-i18n="f1_d" style="margin:0; font-size:13.5px; color:var(--ink-muted);">一笔咖啡销售同时出现在收银明细与开票页，一本书的进价又恰好等于标价。工作台先去除重复销售，再把异常成本标给店员核实，财务拿到的始终是复核过的版本。</p>
+        </a>
+        <a class="frame family-card" href="https://yuxuan6426.github.io/paris-baguette-psi-bot/" target="_blank" rel="noopener">
+          <div class="family-slug">paris-baguette-psi-bot</div>
+          <h3 data-i18n="f2_t" style="margin:0;">巴黎贝甜月结工作台</h3>
+          <p data-i18n="f2_d" style="margin:0; font-size:13.5px; color:var(--ink-muted);">11 月 25 日进的面包与 26 日进的纸袋分属两个账期。工作台按门店结账日归集资料，分开核对食品、物耗与实盘，确保下一期从准确的结存起步。</p>
+        </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer_left">© 2026 缪雨轩 (yuxuan6426) · Apache-2.0 开源 · 通用核算方法与合成样例</span>
+      <span data-i18n="footer_right">零真实门店数据 · 本机配置与账本留在本机</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

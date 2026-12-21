@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="542" viewBox="0 0 960 542" role="img" aria-label="Resolve one disputed day">
+<title>Resolve one disputed day</title>
+<defs>
+ <pattern id="swiss-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#172333" stroke-width="1.4"/></pattern>
+ <marker id="arrow" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#89E3C1"/></marker>
+ <style>text{font-family:'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif}.tech{font-family:'Cascadia Code',Consolas,monospace;letter-spacing:1px}</style>
+</defs>
+<rect width="960" height="542" fill="#0B1120"/><rect x="1" y="1" width="958" height="540" fill="url(#swiss-grid)" stroke="#F8FAFC" stroke-width="1.6"/>
+<rect x="33" y="28" width="9" height="16" stroke="none" fill="#F97316"/>
+<text x="54" y="42" font-size="17" font-weight="650" fill="#C4D1DE" class="tech" text-anchor="start">FIG. 02   /   WORKBENCH   FLOW</text>
+<text x="927" y="42" font-size="18" font-weight="660" fill="#89E3C1" text-anchor="end">Molly Tea</text>
+<path d="M32 61H928" stroke="#3B5063" stroke-width="1.5" fill="none"/>
+<text x="32" y="107" font-size="30" font-weight="720" fill="#F8FAFC" text-anchor="start">Resolve one disputed day</text>
+<text x="926" y="104" font-size="17" font-weight="650" fill="#C4D1DE" class="tech" text-anchor="end">CORE FLOW</text>
+<rect x="42" y="136" width="410" height="128" stroke="#3B5063" stroke-width="1.5" fill="#111A2B"/>
+<rect x="60" y="154" width="47" height="29" stroke="none" fill="#F8FAFC"/>
+<text x="72" y="175" font-size="18" font-weight="700" fill="#0B1120" class="tech" text-anchor="start">01</text>
+<text x="123" y="178" font-size="22" font-weight="700" fill="#F8FAFC" text-anchor="start">Two daily reports</text>
+<path d="M61 200h372" stroke="#3B5063" stroke-width="1" fill="none"/>
+<text x="61" y="237" font-size="19" font-weight="500" fill="#C4D1DE" text-anchor="start">Same date, different totals</text>
+<rect x="507" y="136" width="410" height="128" stroke="#3B5063" stroke-width="1.5" fill="#111A2B"/>
+<rect x="525" y="154" width="47" height="29" stroke="none" fill="#F8FAFC"/>
+<text x="537" y="175" font-size="18" font-weight="700" fill="#0B1120" class="tech" text-anchor="start">02</text>
+<text x="588" y="178" font-size="22" font-weight="700" fill="#F8FAFC" text-anchor="start">Flag the conflict</text>
+<path d="M526 200h372" stroke="#3B5063" stroke-width="1" fill="none"/>
+<text x="526" y="237" font-size="19" font-weight="500" fill="#C4D1DE" text-anchor="start">Keep both original files</text>
+<rect x="507" y="312" width="410" height="128" stroke="#89E3C1" stroke-width="2.3" fill="#0E2D2A"/>
+<path d="M524 312h-17v17 M900 312h17v17 M507 423v17h17 M900 440h17v-17" stroke="#89E3C1" stroke-width="3.3" fill="none"/>
+<rect x="525" y="330" width="47" height="29" stroke="none" fill="#89E3C1"/>
+<text x="537" y="351" font-size="18" font-weight="700" fill="#0B1120" class="tech" text-anchor="start">03</text>
+<text x="588" y="354" font-size="22" font-weight="700" fill="#89E3C1" text-anchor="start">Pick the right total</text>
+<path d="M526 376h372" stroke="#3B5063" stroke-width="1" fill="none"/>
+<text x="526" y="413" font-size="19" font-weight="500" fill="#C4D1DE" text-anchor="start">Use the new or original file</text>
+<rect x="42" y="312" width="410" height="128" stroke="#3B5063" stroke-width="1.5" fill="#111A2B"/>
+<rect x="60" y="330" width="47" height="29" stroke="none" fill="#F8FAFC"/>
+<text x="72" y="351" font-size="18" font-weight="700" fill="#0B1120" class="tech" text-anchor="start">04</text>
+<text x="123" y="354" font-size="22" font-weight="700" fill="#F8FAFC" text-anchor="start">Reopen the ledger</text>
+<path d="M61 376h372" stroke="#3B5063" stroke-width="1" fill="none"/>
+<text x="61" y="413" font-size="19" font-weight="500" fill="#C4D1DE" text-anchor="start">Read back the saved choice</text>
+<path d="M33 471H927" stroke="#3B5063" stroke-width="1.5" fill="none"/>
+<text x="35" y="510" font-size="19" font-weight="550" fill="#C4D1DE" text-anchor="start">Check stock counts, orders and opening balances before sign-off.</text>
+<path d="M453 200H505" stroke="#89E3C1" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<path d="M712 265V310" stroke="#89E3C1" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<path d="M505 376H454" stroke="#89E3C1" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+</svg>
