@@ -1,5 +1,6 @@
 const I18N = {
   zh: {
+  guide: "店员手册", guideStart: "第一次用？打开店员手册",
   "nav_flow": "业务流程",
   "nav_prompt": "AI 接入",
   "nav_compare": "价值对照",
@@ -86,6 +87,7 @@ const I18N = {
   "f2_d": "11 月 25 日进的面包与 26 日进的纸袋分属两个账期。工作台按门店结账日归集资料，分开核对食品、物耗与实盘，确保下一期从准确的结存起步。"
 },
   en: {
+  guide: "Staff guide", guideStart: "First shift? Open the staff guide",
   "nav_flow": "Workflow",
   "nav_prompt": "AI Prompts",
   "nav_compare": "Comparison",
@@ -223,6 +225,7 @@ const I18N = {
     });
     if (langBtn) langBtn.textContent = lang === 'zh' ? 'EN' : '中文';
     if (themeBtn) themeBtn.textContent = theme === 'light' ? 'DARK' : 'LIGHT';
+    document.querySelectorAll('.guide-entry').forEach(a => a.href = 'guide.html?lang=' + lang + '&theme=' + theme);
     updateVisuals();
     updatePrompt();
   }
